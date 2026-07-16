@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+</head>
+<body>
+    <h2>Royhatan otish </h2>
+    <style>
+        body{
+            padding-top: 200px;
+            margin-left: 300px;
+        }
+    </style>
+
+    <form method="post">
+        {% csrf_token %}
+        <input type="text" name="first_name" placeholder="Ismingiz kiriting">
+        <input type="text" name="last_name" placeholder="Familya kiriting">
+        <br><br>
+        <input type="text" name="username" placeholder="Username kiriting">
+        <input type="text" name="phone_number" placeholder="Telefon raqam kiriting">
+        <br><br>
+        <input type="password" name="password" placeholder="Parol kiriting">
+        <br><br>
+        <button type="submit">enter</button>
+    </form>
+    <br>
+    <a href="{% url 'login_list' %}">Login kirish </a>
+</body>
+</html>

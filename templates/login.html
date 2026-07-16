@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+</head>
+
+<body>
+    <h1>Tizimga kirish </h1>
+    <style>
+        body {
+            padding-top: 200px;
+            margin-left: 300px;
+        }
+    </style>
+
+    <form method="post">
+        {% csrf_token %}
+        <input type="text" name="username" placeholder="Ismingiz kiriting">
+        <br><br>
+        <input type="password" name="password" placeholder="Parol kiriting">
+        <br><br>
+        <button type="submit">enter</button>
+    </form>
+    <br>
+    <a href="{% url 'register_list' %}">Royxatn otmagan bosin ot</a>
+</body>
+
+</html>
